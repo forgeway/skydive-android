@@ -1,0 +1,13 @@
+# Core open-source runtime dependencies (installed automatically by ./setup.sh)
+numpy==2.2.3
+Pillow==11.1.0
+soundfile==0.13.1
+modelscope==1.23.0
+mlx==0.23.1; sys_platform == "darwin" and platform_machine == "arm64"
+mlx-whisper==0.4.2; sys_platform == "darwin" and platform_machine == "arm64"
+pyobjc-framework-Vision==11.0; sys_platform == "darwin"
+pyobjc-framework-Cocoa==11.0; sys_platform == "darwin"
+
+# Test & lint
+pytest==8.3.4
+pyflakes==3.2.0

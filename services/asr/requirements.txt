@@ -1,0 +1,5 @@
+numpy==2.2.3
+soundfile==0.13.1
+mlx-whisper==0.4.2
+modelscope==1.23.0
+pyobjc-framework-Cocoa==11.0; sys_platform == "darwin"

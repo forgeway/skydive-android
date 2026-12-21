@@ -1,0 +1,11 @@
+#!/bin/bash
+# Run a module or script with the configured pilot Python environment, e.g.:
+#   ./run pilot.cli voice "打开设置，把深色模式打开" --home
+#   ./run pytest tests -q
+set -euo pipefail
+HERE="$(cd "$(dirname "$0")" && pwd)"
+source "$HERE/setup/env.sh"
+if [ "${1:-}" = "-c" ] || [ -f "${1:-}" ]; then
+    exec "$SKYDIVE_PYTHON" "$@"
+fi
+exec "$SKYDIVE_PYTHON" -m "$@"

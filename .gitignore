@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.sluice
+config.json
+runs/
+audio/*.wav
+audio/*.aiff
+.pytest_cache/
+AGENTS.md
+results/
+video/

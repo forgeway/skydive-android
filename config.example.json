@@ -1,0 +1,33 @@
+{
+  "vlm": {
+    "mode": "local",
+    "base_url": "http://127.0.0.1:8791",
+    "api_key": "",
+    "model": "Qwen4-35B-A3B-mmap",
+    "grammar": true
+  },
+  "asr": {
+    "mode": "local",
+    "base_url": "http://127.0.0.1:8792",
+    "api_key": "",
+    "partial_model": "whisper-small-mlx",
+    "final_model": "whisper-large-v3-turbo",
+    "step_seconds": 0.3,
+    "endpoint_seconds": 0.6
+  },
+  "tts": {
+    "mode": "local",
+    "base_url": "http://127.0.0.1:8793",
+    "api_key": "",
+    "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "voice": "vivian",
+    "fallback_system_say": true
+  },
+  "android": {
+    "mode": "local",
+    "adb": "adb",
+    "adb_server_socket": "",
+    "serial": "",
+    "avd": ""
+  }
+}
